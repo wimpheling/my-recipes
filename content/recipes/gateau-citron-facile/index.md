@@ -8,14 +8,14 @@ tagline: "Un gâteau au citron ultra simple, prêt en 10 min — un bol, un foue
 servings: 8
 prep_time: 10
 cook_time: 35
-calories: 300
+calories: 268
 ingredients:
   - section: "Gâteau"
     items:
       - qty: 200
         unit: g
         item: "farine de blé"
-      - qty: 150
+      - qty: 100
         unit: g
         item: "sucre en poudre"
       - qty: 3
@@ -38,7 +38,7 @@ ingredients:
         item: "sel"
   - section: "Nappage (optionnel)"
     items:
-      - qty: 30
+      - qty: 15
         unit: g
         item: "sucre en poudre"
       - qty: 1/2
@@ -51,5 +51,5 @@ directions:
   - "Verser dans le moule. Enfourner 30-35 min. Vérifier la cuisson avec un couteau : la lame doit ressortir sèche."
   - "Pendant ce temps, préparer le nappage : mélanger le jus d'1/2 citron avec le sucre."
   - "Démouler le gâteau encore chaud. Piquer la surface à la fourchette et verser le nappage uniformément dessus. Laisser tiédir ou refroidir complètement."
-notes: "**Le gâteau au yaourt le plus simple du monde** : pas de robot nécessaire, pas de beurre à sortir à l'avance. Un bol, un fouet, 10 min chrono.\n\n**Citron** : prendre un citron entier (zeste + jus) dans la pâte. Le nappage utilise le jus d'un deuxième demi-citron — si le premier est juteux, il peut suffire pour les deux.\n\n**Variantes** : remplacer le citron par de l'orange, ou ajouter 50g de pavot avec le zeste. Pour un gâteau encore plus moelleux, remplacer le yaourt nature par un yaourt à la grecque.\n\n**Conservation** : se conserve 3-4 jours à température ambiante (filmé). Encore meilleur le lendemain.\n\n**Calories** : ~304 kcal/100g | ~300 kcal/portion (8 parts) | ~2401 kcal le total (avec nappage)."
+notes: "**Le gâteau au yaourt le plus simple du monde** : pas de robot nécessaire, pas de beurre à sortir à l'avance. Un bol, un fouet, 10 min chrono.\n\n**Citron** : prendre un citron entier (zeste + jus) dans la pâte. Le nappage utilise le jus d'un deuxième demi-citron — si le premier est juteux, il peut suffire pour les deux.\n\n**Variantes** : remplacer le citron par de l'orange, ou ajouter 50g de pavot avec le zeste. Pour un gâteau encore plus moelleux, remplacer le yaourt nature par un yaourt à la grecque.\n\n**Conservation** : se conserve 3-4 jours à température ambiante (filmé). Encore meilleur le lendemain.\n\n**Calories** : ~295 kcal/100g | ~268 kcal/portion (8 parts) | ~2141 kcal le total (avec petit nappage)."
 ---
